@@ -37,6 +37,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0049-group-anagrams](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0049-group-anagrams) |
 | [0074-search-a-2d-matrix](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0074-search-a-2d-matrix) |
 | [0075-sort-colors](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0075-sort-colors) |
+| [0137-single-number-ii](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0137-single-number-ii) |
 | [0169-majority-element](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0179-largest-number](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0179-largest-number) |
 | [0209-minimum-size-subarray-sum](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0209-minimum-size-subarray-sum) |
@@ -85,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0137-single-number-ii](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0137-single-number-ii) |
 | [0187-repeated-dna-sequences](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0187-repeated-dna-sequences) |
 | [0191-number-of-1-bits](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0191-number-of-1-bits) |
 | [0231-power-of-two](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0231-power-of-two) |
