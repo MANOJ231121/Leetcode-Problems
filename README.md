@@ -23,6 +23,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0179-largest-number](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0179-largest-number) |
 | [0187-repeated-dna-sequences](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0187-repeated-dna-sequences) |
 | [0412-fizz-buzz](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0412-fizz-buzz) |
+| [3884-first-matching-character-from-both-ends](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sliding Window
 |  |
 | ------- |
@@ -62,6 +63,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0075-sort-colors](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0075-sort-colors) |
 | [0287-find-the-duplicate-number](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0287-find-the-duplicate-number) |
+| [3884-first-matching-character-from-both-ends](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 ## Sorting
 |  |
 | ------- |
