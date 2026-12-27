@@ -25,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0412-fizz-buzz](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0412-fizz-buzz) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
+| [3894-traffic-signal-color](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
 |  |
 | ------- |
@@ -198,6 +199,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [2235-add-two-integers](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/2235-add-two-integers) |
 | [3360-stone-removal-game](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Quicksort
 |  |
 | ------- |
@@ -242,6 +244,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0412-fizz-buzz](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0412-fizz-buzz) |
 | [3360-stone-removal-game](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3360-stone-removal-game) |
+| [3894-traffic-signal-color](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Rolling Hash
 |  |
 | ------- |
