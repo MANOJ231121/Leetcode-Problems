@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0187-repeated-dna-sequences) |
 | [0229-majority-element-ii](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0229-majority-element-ii) |
 | [0904-fruit-into-baskets](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## String
 |  |
 | ------- |
@@ -24,6 +25,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0187-repeated-dna-sequences](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0187-repeated-dna-sequences) |
 | [0412-fizz-buzz](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0412-fizz-buzz) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [3884-first-matching-character-from-both-ends](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3884-first-matching-character-from-both-ends) |
 | [3894-traffic-signal-color](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/3894-traffic-signal-color) |
 ## Sliding Window
@@ -64,6 +66,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0704-binary-search](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0704-binary-search) |
 | [0904-fruit-into-baskets](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0904-fruit-into-baskets) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/2089-find-target-indices-after-sorting-array) |
 ## Two Pointers
 |  |
@@ -138,6 +141,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0169-majority-element](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/0229-majority-element-ii) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/MANOJ231121/Leetcode-Problems/tree/master/2053-kth-distinct-string-in-an-array) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
